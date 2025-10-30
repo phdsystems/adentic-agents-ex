@@ -1,0 +1,42 @@
+---
+name: "electrical-engineering"
+version: "1.0.0"
+description: "Electrical engineering domain with circuit design, power systems, embedded\
+  \ systems, and signal processing agents"
+outputFormats:
+- "circuit-schematic"
+- "pcb-layout"
+- "power-analysis"
+- "embedded-code"
+- "signal-analysis"
+- "technical-specification"
+- "test-procedure"
+agentDirectory: "agents/"
+dependencies: []
+enabled: true
+metadata:
+  category: "engineering"
+  author: "PHD Systems"
+  license: "MIT"
+  industries:
+  - "Electronics Manufacturing"
+  - "Automotive"
+  - "Aerospace"
+  - "Telecommunications"
+  - "Consumer Electronics"
+  - "Industrial Automation"
+  - "Renewable Energy"
+  domains:
+  - "Circuit Design"
+  - "Power Systems"
+  - "Embedded Systems"
+  - "Signal Processing"
+  - "PCB Design"
+  - "Control Systems"
+  standards:
+  - "IPC-2221"
+  - "IPC-A-610"
+  - "IEEE 1584"
+  - "IEC 61508"
+  - "ISO 26262"
+  - "UL 508A"

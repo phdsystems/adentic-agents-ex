@@ -1,0 +1,34 @@
+---
+name: "finance"
+version: "1.0.0"
+description: "Finance domain with financial crime detection, investment management,\
+  \ quantitative trading, technical trading, and research agents"
+outputFormats:
+- "financial-report"
+- "compliance-memo"
+- "investment-analysis"
+- "research-report"
+- "risk-assessment"
+- "trading-analysis"
+- "technical-analysis"
+- "backtest-report"
+agentDirectory: "agents/"
+dependencies: []
+enabled: true
+metadata:
+  category: "finance"
+  author: "PHD Systems"
+  license: "MIT"
+  industries:
+  - "Banking"
+  - "Asset Management"
+  - "Fintech"
+  - "Compliance"
+  - "Investment Services"
+  regulatoryFrameworks:
+  - "FATF"
+  - "BSA/AML"
+  - "FinCEN"
+  - "SEC"
+  - "FINRA"
+  - "MiFID II"

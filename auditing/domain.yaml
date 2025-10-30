@@ -1,0 +1,36 @@
+---
+name: "auditing"
+version: "1.0.0"
+description: "Auditing domain with internal audit, external audit, IT audit, compliance\
+  \ audit, and forensic audit agents"
+outputFormats:
+- "audit-report"
+- "compliance-assessment"
+- "risk-assessment"
+- "audit-findings"
+- "remediation-plan"
+agentDirectory: "agents/"
+dependencies: []
+enabled: true
+metadata:
+  category: "auditing"
+  author: "PHD Systems"
+  license: "MIT"
+  industries:
+  - "Public Accounting"
+  - "Internal Audit"
+  - "Forensic Accounting"
+  - "IT Audit"
+  - "Compliance Auditing"
+  specializations:
+  - "Internal Audit"
+  - "External Audit"
+  - "IT Audit"
+  - "Compliance Audit"
+  - "Forensic Audit"
+  standards:
+  - "IIA Standards"
+  - "GAAS"
+  - "PCAOB"
+  - "ISO 19011"
+  - "COBIT"

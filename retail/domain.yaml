@@ -1,0 +1,35 @@
+---
+name: "retail"
+version: "1.0.0"
+description: "Retail domain with store operations, merchandising, customer experience,\
+  \ loss prevention, and retail analytics agents"
+outputFormats:
+- "store-operations-report"
+- "merchandising-plan"
+- "customer-experience-analysis"
+- "loss-prevention-report"
+- "retail-analytics-dashboard"
+agentDirectory: "agents/"
+dependencies: []
+enabled: true
+metadata:
+  category: "retail"
+  author: "PHD Systems"
+  license: "MIT"
+  industries:
+  - "Brick and Mortar Retail"
+  - "Omnichannel Retail"
+  - "Grocery Retail"
+  - "Fashion Retail"
+  - "Department Stores"
+  specializations:
+  - "Store Operations"
+  - "Merchandising"
+  - "Customer Experience"
+  - "Loss Prevention"
+  - "Retail Analytics"
+  technologies:
+  - "POS Systems"
+  - "Inventory Management"
+  - "Customer Loyalty"
+  - "Store Analytics"

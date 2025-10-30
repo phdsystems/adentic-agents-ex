@@ -1,0 +1,48 @@
+---
+name: "education"
+version: "1.0.0"
+description: "Education domain with curriculum design, instructional design, educational\
+  \ technology, assessment, and student success agents"
+outputFormats:
+- "curriculum-plan"
+- "lesson-plan"
+- "assessment-rubric"
+- "learning-module"
+- "student-support-plan"
+- "course-outline"
+agentDirectory: "agents/"
+dependencies: []
+enabled: true
+metadata:
+  category: "education"
+  author: "PHD Systems"
+  license: "MIT"
+  industries:
+  - "Higher Education"
+  - "K-12 Education"
+  - "Corporate Training"
+  - "EdTech"
+  - "Online Learning"
+  - "Professional Development"
+  - "Vocational Training"
+  specializations:
+  - "Curriculum Design"
+  - "Instructional Design"
+  - "Educational Technology"
+  - "Assessment & Evaluation"
+  - "Student Success"
+  - "Learning Experience Design"
+  frameworks:
+  - "Bloom's Taxonomy"
+  - "ADDIE Model"
+  - "Universal Design for Learning (UDL)"
+  - "QM (Quality Matters)"
+  - "ISTE Standards"
+  - "Backward Design"
+  platforms:
+  - "Canvas"
+  - "Blackboard"
+  - "Moodle"
+  - "Google Classroom"
+  - "Coursera"
+  - "Udemy"

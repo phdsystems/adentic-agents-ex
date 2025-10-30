@@ -1,0 +1,34 @@
+---
+name: "mining"
+version: "1.0.0"
+description: "Mining domain with mining engineering, geology, safety, equipment maintenance,\
+  \ and production planning agents"
+outputFormats:
+- "mining-plan"
+- "geological-survey"
+- "safety-report"
+- "maintenance-schedule"
+- "production-report"
+agentDirectory: "agents/"
+dependencies: []
+enabled: true
+metadata:
+  category: "mining"
+  author: "PHD Systems"
+  license: "MIT"
+  industries:
+  - "Surface Mining"
+  - "Underground Mining"
+  - "Coal Mining"
+  - "Metal Mining"
+  - "Mineral Extraction"
+  specializations:
+  - "Mining Engineering"
+  - "Geological Surveying"
+  - "Mine Safety"
+  - "Equipment Maintenance"
+  - "Production Planning"
+  standards:
+  - "MSHA Regulations"
+  - "ISO 45001"
+  - "Mine Safety Standards"

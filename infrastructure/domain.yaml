@@ -1,0 +1,43 @@
+---
+name: "infrastructure"
+version: "1.0.0"
+description: "Infrastructure and DevOps domain with container orchestration, IaC,\
+  \ cloud infrastructure, database, network, and monitoring agents"
+outputFormats:
+- "infrastructure-report"
+- "runbook"
+- "architecture-diagram"
+- "configuration-guide"
+- "troubleshooting-guide"
+- "security-assessment"
+- "capacity-planning"
+- "disaster-recovery-plan"
+agentDirectory: "agents/"
+dependencies: []
+enabled: true
+metadata:
+  category: "infrastructure"
+  author: "PHD Systems"
+  license: "MIT"
+  industries:
+  - "Cloud Computing"
+  - "DevOps"
+  - "Platform Engineering"
+  - "Site Reliability Engineering"
+  - "IT Operations"
+  technologies:
+  - "Kubernetes"
+  - "Docker"
+  - "Terraform"
+  - "AWS"
+  - "Azure"
+  - "GCP"
+  - "Ansible"
+  - "Prometheus"
+  - "Grafana"
+  standards:
+  - "ITIL"
+  - "ISO 27001"
+  - "CIS Benchmarks"
+  - "NIST Cybersecurity Framework"
+  - "Cloud Native Computing Foundation (CNCF)"

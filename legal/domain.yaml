@@ -1,0 +1,19 @@
+---
+name: "legal"
+version: "1.0.0"
+description: "Legal domain with contract analysis, compliance, research, and litigation\
+  \ agents"
+outputFormats:
+- "legal-memo"
+- "client-summary"
+- "regulatory-report"
+agentDirectory: "agents/"
+dependencies: []
+enabled: true
+metadata:
+  category: "legal"
+  author: "PHD Systems"
+  license: "MIT"
+  jurisdictions:
+  - "US"
+  - "International"

@@ -1,0 +1,50 @@
+---
+name: "marketing"
+version: "1.0.0"
+description: "Marketing domain with content strategy, SEO/SEM, social media, branding,\
+  \ and analytics agents"
+outputFormats:
+- "content-strategy"
+- "seo-audit"
+- "social-media-plan"
+- "brand-guidelines"
+- "marketing-report"
+- "campaign-brief"
+- "performance-dashboard"
+agentDirectory: "agents/"
+dependencies: []
+enabled: true
+metadata:
+  category: "marketing"
+  author: "PHD Systems"
+  license: "MIT"
+  industries:
+  - "Digital Marketing"
+  - "Advertising"
+  - "E-commerce"
+  - "SaaS"
+  - "B2B Marketing"
+  - "B2C Marketing"
+  - "Agency Services"
+  specializations:
+  - "Content Marketing"
+  - "SEO/SEM"
+  - "Social Media Marketing"
+  - "Brand Management"
+  - "Marketing Analytics"
+  - "Growth Marketing"
+  - "Performance Marketing"
+  platforms:
+  - "Google Analytics"
+  - "Google Ads"
+  - "Facebook Ads"
+  - "LinkedIn Ads"
+  - "HubSpot"
+  - "Mailchimp"
+  - "SEMrush"
+  - "Ahrefs"
+  standards:
+  - "GDPR Compliance"
+  - "CCPA Compliance"
+  - "CAN-SPAM Act"
+  - "IAB Standards"

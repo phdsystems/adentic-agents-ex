@@ -1,0 +1,16 @@
+---
+name: "healthcare"
+version: "1.0.0"
+description: "Healthcare domain with diagnostic, treatment, triage, and pharmacy agents"
+outputFormats:
+- "clinical"
+- "patient-friendly"
+- "administrative"
+agentDirectory: "agents/"
+dependencies: []
+enabled: true
+metadata:
+  category: "healthcare"
+  author: "PHD Systems"
+  license: "MIT"
+  compliance: "HIPAA-ready"

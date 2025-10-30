@@ -1,0 +1,74 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xmlns="http://maven.apache.org/POM/4.0.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 https://maven.apache.org/xsd/maven-4.0.0.xsd">
+  <modelVersion>4.0.0</modelVersion>
+
+  <parent>
+    <groupId>com.example</groupId>
+    <artifactId>software-engineer</artifactId>
+    <version>0.0.1-SNAPSHOT</version>
+    <relativePath>../pom.xml</relativePath>
+  </parent>
+
+  <artifactId>adentic-examples</artifactId>
+  <packaging>pom</packaging>
+  <name>Adentic Framework Examples</name>
+  <description>Example applications demonstrating Adentic Framework usage</description>
+
+  <modules>
+    <module>finance</module>
+    <module>healthcare</module>
+    <module>infrastructure</module>
+    <module>legal</module>
+    <module>micronaut-example</module>
+    <module>quarkus-example</module>
+    <module>software-engineering</module>
+    <module>vanilla-java</module>
+
+    <!-- AgenticBoot Examples -->
+    <module>agenticboot-simple-agent-example</module>
+    <module>agenticboot-async-example</module>
+    <!-- Temporarily disabled - see doc/BOOT_EXAMPLES_STATUS.md for status -->
+    <!-- <module>agenticboot-retry-example</module> -->
+    <!-- <module>agenticboot-rate-limiting-example</module> -->
+    <!-- <module>agenticboot-vector-db-example</module> -->
+    <!-- <module>agenticboot-complete-workflow-example</module> -->
+    <!-- <module>agenticboot-container-agent-example</module> -->
+    <!-- <module>agenticboot-llm-agent-example</module> -->
+    <!-- <module>agenticboot-agent-with-tools-example</module> -->
+
+    <!-- Real-World Example Applications -->
+    <module>ai-research-assistant</module>
+    <module>code-review-agent</module>
+    <module>data-analysis-agent</module>
+    <module>devops-agent</module>
+    <module>trading-bot</module>
+    <module>dependency-example</module>
+  </modules>
+
+  <build>
+    <plugins>
+      <!-- Inherit code quality plugins from parent -->
+      <plugin>
+        <groupId>org.apache.maven.plugins</groupId>
+        <artifactId>maven-compiler-plugin</artifactId>
+      </plugin>
+      <plugin>
+        <groupId>org.apache.maven.plugins</groupId>
+        <artifactId>maven-checkstyle-plugin</artifactId>
+      </plugin>
+      <plugin>
+        <groupId>org.apache.maven.plugins</groupId>
+        <artifactId>maven-pmd-plugin</artifactId>
+      </plugin>
+      <plugin>
+        <groupId>com.github.spotbugs</groupId>
+        <artifactId>spotbugs-maven-plugin</artifactId>
+      </plugin>
+      <plugin>
+        <groupId>com.diffplug.spotless</groupId>
+        <artifactId>spotless-maven-plugin</artifactId>
+      </plugin>
+    </plugins>
+  </build>
+
+</project>

@@ -1,0 +1,42 @@
+---
+name: "insurance"
+version: "1.0.0"
+description: "Insurance domain with underwriting, claims, actuarial, and insurance\
+  \ sales agents"
+outputFormats:
+- "underwriting-decision"
+- "claims-assessment"
+- "actuarial-analysis"
+- "policy-quote"
+- "risk-rating"
+agentDirectory: "agents/"
+dependencies: []
+enabled: true
+metadata:
+  category: "insurance"
+  author: "PHD Systems"
+  license: "MIT"
+  industries:
+  - "Property & Casualty Insurance"
+  - "Life Insurance"
+  - "Health Insurance"
+  - "Commercial Insurance"
+  - "Reinsurance"
+  - "InsurTech"
+  specializations:
+  - "Underwriting"
+  - "Claims Management"
+  - "Actuarial Science"
+  - "Risk Assessment"
+  - "Insurance Sales"
+  regulations:
+  - "NAIC Model Laws"
+  - "State Insurance Regulations"
+  - "HIPAA"
+  - "ACA (Affordable Care Act)"
+  - "Solvency II"
+  standards:
+  - "ISO"
+  - "ACORD"
+  - "GAAP"
+  - "SAP (Statutory Accounting Principles)"

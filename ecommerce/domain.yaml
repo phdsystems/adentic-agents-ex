@@ -1,0 +1,38 @@
+---
+name: "ecommerce"
+version: "1.0.0"
+description: "E-commerce domain with product management, customer service, inventory,\
+  \ marketing, order fulfillment, and payment processing agents"
+outputFormats:
+- "product-listing"
+- "customer-support-response"
+- "inventory-report"
+- "marketing-campaign"
+- "order-confirmation"
+- "shipping-notification"
+- "payment-receipt"
+agentDirectory: "agents/"
+dependencies: []
+enabled: true
+metadata:
+  category: "ecommerce"
+  author: "PHD Systems"
+  license: "MIT"
+  industries:
+  - "Retail"
+  - "Online Marketplaces"
+  - "D2C Brands"
+  - "B2B E-commerce"
+  - "Dropshipping"
+  platforms:
+  - "Shopify"
+  - "WooCommerce"
+  - "Magento"
+  - "BigCommerce"
+  - "Amazon"
+  - "eBay"
+  standards:
+  - "PCI DSS"
+  - "GDPR"
+  - "CCPA"
+  - "ISO 27001"

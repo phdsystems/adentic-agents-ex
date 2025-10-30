@@ -1,0 +1,47 @@
+---
+name: "banking"
+version: "1.0.0"
+description: "Banking domain with retail banking, commercial banking, risk management,\
+  \ compliance, and loan underwriting agents"
+outputFormats:
+- "banking-report"
+- "risk-assessment"
+- "compliance-report"
+- "loan-analysis"
+- "account-summary"
+- "transaction-report"
+agentDirectory: "agents/"
+dependencies: []
+enabled: true
+metadata:
+  category: "banking"
+  author: "PHD Systems"
+  license: "MIT"
+  industries:
+  - "Retail Banking"
+  - "Commercial Banking"
+  - "Investment Banking"
+  - "Credit Unions"
+  - "Fintech"
+  - "Digital Banking"
+  specializations:
+  - "Retail Banking"
+  - "Commercial Lending"
+  - "Risk Management"
+  - "Regulatory Compliance"
+  - "Credit Analysis"
+  - "Anti-Money Laundering"
+  regulations:
+  - "Basel III"
+  - "Dodd-Frank Act"
+  - "Bank Secrecy Act (BSA)"
+  - "USA PATRIOT Act"
+  - "GDPR"
+  - "FFIEC"
+  - "FDIC Regulations"
+  - "OCC Regulations"
+  standards:
+  - "ISO 20022"
+  - "PCI DSS"
+  - "SWIFT"
+  - "SOX Compliance"

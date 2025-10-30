@@ -1,0 +1,44 @@
+---
+name: "research"
+version: "1.0.0"
+description: "Research domain with general research coordination, fact-finding, data\
+  \ analysis, literature review, and market research agents"
+outputFormats:
+- "research-report"
+- "fact-check-report"
+- "data-analysis-report"
+- "literature-review"
+- "market-research-report"
+- "research-brief"
+agentDirectory: "agents/"
+dependencies: []
+enabled: true
+metadata:
+  category: "research"
+  author: "PHD Systems"
+  license: "MIT"
+  industries:
+  - "Academic Research"
+  - "Market Research"
+  - "Data Science"
+  - "Journalism"
+  - "Consulting"
+  - "Policy Research"
+  specializations:
+  - "General Research"
+  - "Fact Verification"
+  - "Data Analysis"
+  - "Literature Review"
+  - "Market Research"
+  - "Competitive Intelligence"
+  methodologies:
+  - "Qualitative Research"
+  - "Quantitative Research"
+  - "Mixed Methods"
+  - "Systematic Review"
+  - "Meta-Analysis"
+  tools:
+  - "Academic Databases (PubMed, JSTOR, Google Scholar)"
+  - "Statistical Software (R, Python, SPSS)"
+  - "Survey Tools (Qualtrics, SurveyMonkey)"
+  - "Data Visualization (Tableau, Power BI)"

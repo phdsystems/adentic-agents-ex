@@ -1,0 +1,35 @@
+---
+name: "media"
+version: "1.0.0"
+description: "Media domain with content production, video editing, broadcast engineering,\
+  \ social media management, and media planning agents"
+outputFormats:
+- "production-plan"
+- "edit-decision-list"
+- "broadcast-schedule"
+- "social-media-calendar"
+- "media-buy-plan"
+agentDirectory: "agents/"
+dependencies: []
+enabled: true
+metadata:
+  category: "media"
+  author: "PHD Systems"
+  license: "MIT"
+  industries:
+  - "Broadcast Media"
+  - "Digital Media"
+  - "Film and TV Production"
+  - "Advertising"
+  - "Content Creation"
+  specializations:
+  - "Content Production"
+  - "Video Editing"
+  - "Broadcast Engineering"
+  - "Social Media Management"
+  - "Media Planning"
+  technologies:
+  - "Adobe Creative Suite"
+  - "DaVinci Resolve"
+  - "Final Cut Pro"
+  - "Broadcast Systems"

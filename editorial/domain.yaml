@@ -1,0 +1,41 @@
+---
+name: "editorial"
+version: "1.0.0"
+description: "Editorial domain with managing editor, copy editor, fact checker, proofreader,\
+  \ and publishing coordinator agents"
+outputFormats:
+- "edited-manuscript"
+- "style-guide"
+- "fact-check-report"
+- "publication-schedule"
+- "editorial-brief"
+- "content-review"
+agentDirectory: "agents/"
+dependencies: []
+enabled: true
+metadata:
+  category: "editorial"
+  author: "PHD Systems"
+  license: "MIT"
+  industries:
+  - "Publishing"
+  - "Journalism"
+  - "Content Production"
+  - "Academic Publishing"
+  - "Technical Writing"
+  - "Magazine Publishing"
+  - "Digital Media"
+  specializations:
+  - "Editorial Management"
+  - "Copy Editing"
+  - "Fact Checking"
+  - "Proofreading"
+  - "Publishing Coordination"
+  - "Style Guide Enforcement"
+  standards:
+  - "AP Style"
+  - "Chicago Manual of Style"
+  - "MLA Style"
+  - "APA Style"
+  - "Reuters Style Guide"
+  - "The Guardian Style Guide"

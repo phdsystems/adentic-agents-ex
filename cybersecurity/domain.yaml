@@ -1,0 +1,46 @@
+---
+name: "cybersecurity"
+version: "1.0.0"
+description: "Cybersecurity domain with security operations, penetration testing,\
+  \ security architecture, incident response, and compliance agents"
+outputFormats:
+- "security-assessment"
+- "vulnerability-report"
+- "incident-report"
+- "compliance-audit"
+- "security-architecture"
+- "threat-intelligence"
+agentDirectory: "agents/"
+dependencies: []
+enabled: true
+metadata:
+  category: "cybersecurity"
+  author: "PHD Systems"
+  license: "MIT"
+  industries:
+  - "Information Security"
+  - "Managed Security Services"
+  - "Security Consulting"
+  - "Cybersecurity Operations"
+  - "Security Software"
+  specializations:
+  - "Security Operations (SOC)"
+  - "Penetration Testing"
+  - "Security Architecture"
+  - "Incident Response"
+  - "Security Compliance"
+  - "Threat Intelligence"
+  frameworks:
+  - "NIST Cybersecurity Framework"
+  - "CIS Controls"
+  - "MITRE ATT&CK"
+  - "ISO 27001"
+  - "OWASP"
+  - "SANS Top 25"
+  standards:
+  - "PCI DSS"
+  - "HIPAA"
+  - "SOC 2"
+  - "GDPR"
+  - "CCPA"
+  - "FedRAMP"

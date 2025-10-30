@@ -1,0 +1,45 @@
+---
+name: "networking"
+version: "1.0.0"
+description: "Networking domain with network engineering, network security, cloud\
+  \ networking, NOC operations, and network performance agents"
+outputFormats:
+- "network-design"
+- "security-config"
+- "performance-report"
+- "troubleshooting-guide"
+- "noc-incident"
+agentDirectory: "agents/"
+dependencies: []
+enabled: true
+metadata:
+  category: "networking"
+  author: "PHD Systems"
+  license: "MIT"
+  industries:
+  - "Enterprise Networking"
+  - "Cloud Networking"
+  - "Telecommunications"
+  - "Managed Services"
+  - "Network Security"
+  specializations:
+  - "Network Engineering"
+  - "Network Security"
+  - "Cloud Networking"
+  - "NOC Operations"
+  - "Network Performance"
+  technologies:
+  - "Cisco"
+  - "Juniper"
+  - "Arista"
+  - "Palo Alto"
+  - "F5"
+  - "AWS VPC"
+  - "Azure Virtual Network"
+  protocols:
+  - "BGP"
+  - "OSPF"
+  - "EIGRP"
+  - "MPLS"
+  - "VXLAN"
+  - "SD-WAN"
